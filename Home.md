@@ -1,4 +1,4 @@
-Welcome to the bco wiki!
+Welcome to the BCO wiki!
 
 PURL Maintenance
 
