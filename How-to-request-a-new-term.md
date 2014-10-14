@@ -1,0 +1,1 @@
+This is a placeholder for documentation on best practices for making a new term request. See https://github.com/tucotuco/bco/issues/7.
