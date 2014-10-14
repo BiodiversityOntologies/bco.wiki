@@ -1,4 +1,4 @@
-Developing an ontology collaboratively can be a challenge when using Protege as the Ontology editing tool, because every save of the ontology can rearrange the contents of the owl files, making it difficult to track the differences between commits. To overcome these challenges to some extent,  here are two basic recommendations.
+Developing an ontology collaboratively can be a challenge when using Protegé as the Ontology editing tool, because every save of the ontology can rearrange the contents of the owl files, making it difficult to track the differences between commits. To overcome these challenges to some extent,  here are two basic recommendations.
 
 1) limit the scope of changes to solve a particularly well-defined problem, and complete all of the necessary changes in a distinct branch
 
@@ -58,7 +58,7 @@ to
 https://raw.githubusercontent.com/tucotuco/bco/feature/location/src/ontology/dwctype.owl rdf:type owl:Ontology ;
 ```
 
-Save these changes and close the ontology in Protege.
+Save these changes and close the ontology in Protegé.
 
 3a) Make your first commit and push it to your new branch. This commit will only include the changes to the imported file locations so that you will see all of the changes whenever opening and editing the ontology. Do the following:
 
