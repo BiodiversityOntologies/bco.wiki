@@ -1,4 +1,3 @@
-# Collaborative Development
 Developing an ontology collaboratively can be a challenge when using Protege as the Ontology editing tool, because every save of the ontology can rearrange the contents of the owl files, making it difficult to track the differences between commits. To overcome these challenges to some extent,  here are two basic recommendations.
 
 1) limit the scope of changes to solve a particularly well-defined problem, and complete all of the necessary changes in a distinct branch
