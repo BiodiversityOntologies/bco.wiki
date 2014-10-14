@@ -74,4 +74,51 @@ The first command locks the changes in a single package and makes the comment "C
 
 4) Make changes to bco.owl. It is a good idea, when a given functionality is implemented, to save the bco.owl file and make a commit with a clear description of what was achieved with that change.  This makes review as easy as possible, as the limited changes tend to keep the amount of code differences to review to a minimum for a given change. Otherwise it can be quite difficult to understand the changes. If working with imported files, be sure to take into account step 3b, otherwise, push the changes to Github whenever you want someone to review the work.
 
-5) When the issue is putatively solved, commit and push and final changes.
+5) When the issue is putatively solved, commit and push any final changes. In Github, go to your branch and create a pull request. In the pull request, or in a comment after creating it, summarize what you did. In the issue that described the issue you were trying to solve, make a comment with a reference to the page containing the pull request, saying that the issue was addressed there. Ideally, someone other than you should review your work, merge the pull request, and close the original issue or issues.
+
+6) After the merge to master is complete, if any paths were changed for step 3), the one who did the merge should pull these changes from master with
+
+```bash
+git checkout master
+git pull origin master
+```
+
+then change the paths back to point to the master branch. For the example given above in 3), edit bco.owl and change the import from
+
+```bash
+owl:imports <https://raw.githubusercontent.com/tucotuco/bco/feature/location/src/ontology/dwctype.owl> ,
+```
+
+to 
+
+```bash
+owl:imports <https://raw.githubusercontent.com/tucotuco/bco/master/src/ontology/dwctype.owl> ,
+```
+
+...and in dwctype.owl, change the following two lines:
+
+from 
+
+```bash
+@base https://raw.githubusercontent.com/tucotuco/bco/feature/location/src/ontology/dwctype.owl .
+```
+
+to 
+
+```bash
+@base https://raw.githubusercontent.com/tucotuco/bco/master/src/ontology/dwctype.owl .
+```
+
+and from 
+
+```bash
+https://raw.githubusercontent.com/tucotuco/bco/feature/location/src/ontology/dwctype.owl rdf:type owl:Ontology ```
+
+to
+
+```bash
+https://raw.githubusercontent.com/tucotuco/bco/master/src/ontology/dwctype.owl rdf:type owl:Ontology ;
+;
+```
+
+By documenting the changes in the issue, the commits, and in the pull request with comments, interested parties watching the repository will be informed of the changes as they happen.
