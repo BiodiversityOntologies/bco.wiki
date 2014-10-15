@@ -69,6 +69,8 @@ git push origin feature/location
 
 The first command locks the changes in a single package and makes the comment "Changed URL references to use the current development branch" about the nature of those changes. The second command sends the changes to the repository under the branch feature/location. On Github the new branch should appear on the lists the main repository page (https://github.com/tucotuco/bco) and the commit should appear on the list of commits after selecting the branch to which you just pushed the commit.
 
+These changes can also be made in Protege. Open bco.owl, make sure you have the correct ontology selected (using the drop-down menu at the very top of the page), and then editing the ontology IRI.
+
 3b) **Important:** Changes to imported files will not appear in the ontology until they are committed and pushed to the repository. Make all changes to the imported files first, save them, commit them, and push them to the repository before editing the bco.owl file. If while editing bco.owl you find that you need to make a change to an imported file, save bco.owl first, then edit the imported file, save it, commit the changes, and push them. Then reopen bco.owl.
 
 4) Make changes to bco.owl. It is a good idea, when a given functionality is implemented, to save the bco.owl file and make a commit with a clear description of what was achieved with that change.  This makes review as easy as possible, as the limited changes tend to keep the amount of code differences to review to a minimum for a given change. Otherwise it can be quite difficult to understand the changes. If working with imported files, be sure to take into account step 3b, otherwise, push the changes to Github whenever you want someone to review the work.
