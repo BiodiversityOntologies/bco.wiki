@@ -1,1 +1,44 @@
 These guidelines were adapted from the Ontology for Biomedical Investigations (OBI) [new term guidelines](http://obi-ontology.org/page/OBI_term_guidelines).
+
+BCO is a community effort, and we greatly appreciate submissions of new terms and requests for improvement of existing terms! Here are some tips to help you get started.
+
+
+# Existing Terms
+
+Before you submit a new term, please search OntoBee or BioPortal for the term you want and its synonyms. BCO might already include the term you want under a different name.
+
+If you find a term that's close enough, but would like additions or changes made to it, please submit a new ticket to our issue tracker and be sure to include:
+* the name of the term in the title of the ticket
+* the IRI that identifies the term (something like http://purl.obolibrary.org/obo/OBI_0000070)
+* a description of the changes you would like made and reasons for the changes 
+
+When you're ready, follow this link to create a new ticket:
+
+ADD LINK TO ISSUE TRACKER HERE
+
+
+# New Terms
+
+If you don't find the term you're looking for, but it's within OBI's scope of biomedical investigations, please suggest that we add it to OBI as a new term. We'll need the following information before we can add your term (more details below):
+
+# BCO preferred term: a unique, unambiguous label for the term in American English
+# alternative terms: common synonyms or translations
+# textual definition
+# definition source for the textual definition
+# logical definition (or parent term)
+# example(S) of usage
+# term editor: your name, and that of any collaborators, as it should appear in OBI 
+
+# More Details
+
+== More Details ==
+
+BCO is part of the [http://obofoundry.org OBO Foundry Library] and strives to follow the [http://www.obofoundry.org/crit.shtml OBO Foundry Principles]. We have rules for the [http://obi-ontology.org/page/OBI_Minimal_metadata minimal metadata] for every term, and we use the [https://code.google.com/p/information-artifact-ontology/wiki/OntologyMetadata IAO Ontology Metadata] annotations for them. Here are some more details about the information we require for each new term.
+
+1. The [http://purl.obolibrary.org/obo/IAO_0000111 editor preferred term] is an unambiguous label that uniquely identifies the term within the OBO Foundry. There must be one and only one editor preferred term, and it must be in American English. It should not contain any acronyms or jargon words, and it should make sense when read outside the context of a scientific investigation. As you might expect, all these requirements combine to make many of OBI's editor preferred terms long and ugly. But the most important thing is that they're clear! (See also the [http://www.obofoundry.org/wiki/index.php/FP_012_naming_conventions OBO Foundry naming conventions].)
+2. There can be many [http://purl.obolibrary.org/obo/IAO_0000118 alternative term] annotations for a given term in OBI. They can include acronyms and jargon -- in fact, if the editor preferred term spells out an acronym then it's a good idea to put the abbreviated form in an alternative term annotation. They can be in any language, but make sure to specify which language if it is not American English so we can note that. Alternative term annotations do not have to be unique across OBI or the OBO Foundry.
+3. The [http://purl.obolibrary.org/obo/IAO_0000115 textual definition] is the most important annotation because it expresses the meaning of your term. Definitions should have Aristotelian form: &quot;An A is a B that C&quot; where A is your new term, B is the parent term, and C spells out how A is a special kind of B. Every term needs one and only one textual definition, in American English, and definitions must be unique across the OBO Foundry. (See also the OBO Foundry Principle on [http://www.obofoundry.org/wiki/index.php/FP_006_textual_definitions textual definitions].)
+1. Every textual definition should have a [http://purl.obolibrary.org/obo/IAO_0000119 definition source]. If you created the definition, then that source would be you, and we'll record your name. If the definition was adapted from Wikipedia or some other website, then this annotation should contain the permanent URL. If it was adapted from a paper, use its [https://en.wikipedia.org/wiki/Digital_object_identifier DOI] or PubMed URL.
+1. The logical definition of a term is almost as important as the textual definition. I say &quot;almost&quot; because, in case of misunderstandings, the textual definition takes precedence. The logical definition expresses the meaning of the term in a machine-readable way using the [http://www.w3.org/TR/owl2-overview/ Web Ontology Language (OWL) version 2]. Most OBI terms are OWL Classes (i.e. general nouns) and every one of these requires a single parent class. Many of them have more complex logical definitions. If you aren't comfortable specifying a logical definition, that's fine. OBI developers are happy to help create one based on your textual definition.
+1. One or more [http://purl.obolibrary.org/obo/IAO_0000112 example of usage] annotations can really clarify the meaning of a term. While the textual definition must be general enough to cover all cases, the examples provide specific cases that show the term in action. Examples of usage can be common cases that demonstrate the prototypical usage, or uncommon edge cases that delimit the scope of the term. While not strictly required, every new term should have one or more examples of usage.
+1. Finally, we want to give you credit for your work. We will add one or more [http://purl.obolibrary.org/obo/IAO_0000117 term editor] annotations with your name, and the names of others who have collaborated on creating this term for OBI.
