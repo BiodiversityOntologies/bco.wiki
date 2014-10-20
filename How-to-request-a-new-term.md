@@ -2,7 +2,6 @@ These guidelines were adapted from the Ontology for Biomedical Investigations (O
 
 BCO is a community effort, and we greatly appreciate submissions of new terms and requests for improvement of existing terms! Here are some tips to help you get started.
 
-
 ## Existing Terms
 
 Before you submit a new term, please search OntoBee or BioPortal for the term you want and its synonyms. BCO might already include the term you want under a different name.
@@ -12,10 +11,7 @@ If you find a term that's close enough, but would like additions or changes made
 * the IRI that identifies the term (something like http://purl.obolibrary.org/obo/OBI_0000070)
 * a description of the changes you would like made and reasons for the changes 
 
-When you're ready, follow this link to create a new ticket:
-
-ADD LINK TO ISSUE TRACKER HERE
-
+When you're ready, follow [this link to create a new issue]( https://github.com/tucotuco/bco/issues). The label should read: "Change to existing term: label of existing term".
 
 ## New Terms
 
@@ -29,9 +25,11 @@ If you don't find the term you're looking for, but it's within OBI's scope of bi
 * example(S) of usage
 * term editor: your name, and that of any collaborators, as it should appear in OBI 
 
+When you're ready, follow [this link to create a new issue]( https://github.com/tucotuco/bco/issues). The label should read: "New term request: proposed label of new term".
+
 ## More Details
 
-BCO is part of the [http://obofoundry.org OBO Foundry Library] and strives to follow the [http://www.obofoundry.org/crit.shtml OBO Foundry Principles]. We have rules for the [http://obi-ontology.org/page/OBI_Minimal_metadata minimal metadata] for every term, and we use the [https://code.google.com/p/information-artifact-ontology/wiki/OntologyMetadata IAO Ontology Metadata] annotations for them. Here are some more details about the information we require for each new term.
+BCO is part of the [OBO Foundry Library] (http://obofoundry.org) and strives to follow the [OBO Foundry Principles] (http://www.obofoundry.org/crit.shtml). We try to follow the OBI rules for the [minimal metadata] (http://obi-ontology.org/page/OBI_Minimal_metadata) for every term, and we use the [IAO Ontology Metadata] (https://code.google.com/p/information-artifact-ontology/wiki/OntologyMetadata) annotations for them. Here are some more details about the information we require for each new term:
 
 1. The [http://purl.obolibrary.org/obo/IAO_0000111 editor preferred term] is an unambiguous label that uniquely identifies the term within the OBO Foundry. There must be one and only one editor preferred term, and it must be in American English. It should not contain any acronyms or jargon words, and it should make sense when read outside the context of a scientific investigation. As you might expect, all these requirements combine to make many of OBI's editor preferred terms long and ugly. But the most important thing is that they're clear! (See also the [http://www.obofoundry.org/wiki/index.php/FP_012_naming_conventions OBO Foundry naming conventions].)
 1. There can be many [http://purl.obolibrary.org/obo/IAO_0000118 alternative term] annotations for a given term in OBI. They can include acronyms and jargon -- in fact, if the editor preferred term spells out an acronym then it's a good idea to put the abbreviated form in an alternative term annotation. They can be in any language, but make sure to specify which language if it is not American English so we can note that. Alternative term annotations do not have to be unique across OBI or the OBO Foundry.
