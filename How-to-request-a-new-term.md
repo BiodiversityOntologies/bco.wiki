@@ -1,1 +1,1 @@
-This is a placeholder for documentation on best practices for making a new term request. See https://github.com/tucotuco/bco/issues/7.
+These guidelines were adapted from the Ontology for Biomedical Investigations (OBI) [new term guidelines](http://obi-ontology.org/page/OBI_term_guidelines).
