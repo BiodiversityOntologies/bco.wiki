@@ -3,7 +3,7 @@ These guidelines were adapted from the Ontology for Biomedical Investigations (O
 BCO is a community effort, and we greatly appreciate submissions of new terms and requests for improvement of existing terms! Here are some tips to help you get started.
 
 
-# Existing Terms
+## Existing Terms
 
 Before you submit a new term, please search OntoBee or BioPortal for the term you want and its synonyms. BCO might already include the term you want under a different name.
 
@@ -17,21 +17,19 @@ When you're ready, follow this link to create a new ticket:
 ADD LINK TO ISSUE TRACKER HERE
 
 
-# New Terms
+## New Terms
 
 If you don't find the term you're looking for, but it's within OBI's scope of biomedical investigations, please suggest that we add it to OBI as a new term. We'll need the following information before we can add your term (more details below):
 
-# BCO preferred term: a unique, unambiguous label for the term in American English
-# alternative terms: common synonyms or translations
-# textual definition
-# definition source for the textual definition
-# logical definition (or parent term)
-# example(S) of usage
-# term editor: your name, and that of any collaborators, as it should appear in OBI 
+* BCO preferred term: a unique, unambiguous label for the term in American English
+* alternative terms: common synonyms or translations
+* textual definition
+* definition source for the textual definition (preferably a DOI, URI, or ISBN #)
+* logical definition (or parent term)
+* example(S) of usage
+* term editor: your name, and that of any collaborators, as it should appear in OBI 
 
-# More Details
-
-== More Details ==
+## More Details
 
 BCO is part of the [http://obofoundry.org OBO Foundry Library] and strives to follow the [http://www.obofoundry.org/crit.shtml OBO Foundry Principles]. We have rules for the [http://obi-ontology.org/page/OBI_Minimal_metadata minimal metadata] for every term, and we use the [https://code.google.com/p/information-artifact-ontology/wiki/OntologyMetadata IAO Ontology Metadata] annotations for them. Here are some more details about the information we require for each new term.
 
