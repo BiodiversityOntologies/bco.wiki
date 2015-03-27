@@ -25,7 +25,7 @@ Run OBO Ontology Release Tool (OORT) to create a new release folder to hold the 
 
 Save generated release folder to bco directory
 
-Remove unned
+Remove unneeded files. 
 
 From BCO, Refactor - Merge ontologies - select all ontologies except BCO to merge into existing ontology. Save.
 
