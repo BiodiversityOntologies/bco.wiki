@@ -1,3 +1,51 @@
 This is a placeholder for documentation on best practices for making a release of BCO. See https://github.com/tucotuco/bco/issues/7.
 
-1.  Standard within obo foundry - and it is also a best practice for BCO - is to assure that the imports into BCO are the latest/up-to-date.  In the future we may want to look at Jenkins for automating the imports to current vers. 
+1.  Standard within obo foundry - and it is also a best practice for BCO - is to assure that the imports into BCO are the latest/up-to-date.  In the future we may want to look at Jenkins for automating the imports to current version. 
+
+Notes:
+
+Cleanup of old releases
+In Purl.org
+fix IRI to point to Github
+partial redirects should work
+
+In general, for a release, make simple version for public consumption
+Run reasoner, imports are run and asserted
+Merge all imports into bco.owl, pre-reasoned is in non-classified
+
+In Github:
+Create a new release folder to hold the release using the date pattern yyyy-mm-dd
+
+In ontology files:
+Make sure all of the paths are consistent for a persistent immutable release.
+Change Ontology IRI to point to 
+Change Ontology Version IRI to point to
+Change Ontology Prefixes in tab next to Ontology Imports and change if necessary
+
+In Purl.org:
+Log in
+Select PURLs tab
+Choose action - Search for a PURL
+Enter Maintainer IDs 'bcomaintainers'
+Click Search
+Find PURL on the results list
+Click on the modify record icon next to the PURL or choice
+
+1) For a partial redirect for a directory, 'Set Type of PURL' to 'Partial-redirect PURL'
+Set the Target URL to the base URL for the partial redirect.
+Example: https://raw.githubusercontent.com/tucotuco/bco/master/
+
+2) For a release file, 'Set Type of PURL' to 'Simple redirection to a target URL (302)'
+Set the Target URL to the absolute URL of the file.
+Example: http://bco.googlecode.com/git/releases/2014-05-27/bco.owl
+
+
+
+Maintainers in PURL.org:
+log in
+Select GROUPs tab
+Choose action - Modify an existing group
+GroupID - 'bcomaintainers'
+Click on the Modify record icon
+Add to (or remove from) the Maintainer IDs list
+
