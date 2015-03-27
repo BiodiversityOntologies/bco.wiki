@@ -4,7 +4,7 @@ This is a placeholder for documentation on best practices for making a release o
 
 Notes:
 
-Cleanup of old releases
+## Cleanup of old releases
 
 ### In Purl.org
 
@@ -15,13 +15,16 @@ partial redirects should work
 
 In general, for a release, make simple version for public consumption
 
-Run reasoner, imports are run and asserted
+
+http://purl.obolibrary.org/obo/bco/releases/2013-10-01/bco-non-classified.owl
+
+### In Github:
+
+
+Run OBO Ontology Release Tool (OORT) to create a new release folder to hold the release using the date pattern yyyy-mm-dd.
 
 Merge all imports into bco.owl, pre-reasoned is in non-classified
 
-
-### In Github:
-Create a new release folder to hold the release using the date pattern yyyy-mm-dd
 
 
 ### In ontology files:
@@ -78,4 +81,3 @@ GroupID - 'bcomaintainers'
 Click on the Modify record icon
 
 Add to (or remove from) the Maintainer IDs list
-
