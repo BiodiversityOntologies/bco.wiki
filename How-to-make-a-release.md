@@ -23,6 +23,12 @@ http://purl.obolibrary.org/obo/bco/releases/2013-10-01/bco-non-classified.owl
 
 Run OBO Ontology Release Tool (OORT) to create a new release folder to hold the release using the date pattern yyyy-mm-dd.
 
+Save generated release folder to bco directory
+
+Remove unned
+
+From BCO, Refactor - Merge ontologies - select all ontologies except BCO to merge into existing ontology. Save.
+
 Merge all imports into bco.owl, pre-reasoned is in non-classified
 
 
