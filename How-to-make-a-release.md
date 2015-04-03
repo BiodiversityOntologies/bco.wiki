@@ -1,16 +1,13 @@
 This is a placeholder for documentation on best practices for making a release of BCO. See https://github.com/tucotuco/bco/issues/7.
 
+
+# Prepare release candidate
+
 1.  Standard within obo foundry - and it is also a best practice for BCO - is to assure that the imports into BCO are the latest/up-to-date.  In the future we may want to look at Jenkins for automating the imports to current version. 
 
-Notes:
 
-## Cleanup of old releases
 
-### In Purl.org
-
-fix IRI to point to Github
-
-partial redirects should work
+# Construct release folder
 
 
 In general, for a release, make simple version for public consumption
