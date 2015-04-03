@@ -1,13 +1,13 @@
 This is a placeholder for documentation on best practices for making a release of BCO. See https://github.com/tucotuco/bco/issues/7.
 
 
-# Prepare release candidate
+## Prepare release candidate
 
 1.  Standard within obo foundry - and it is also a best practice for BCO - is to assure that the imports into BCO are the latest/up-to-date.  In the future we may want to look at Jenkins for automating the imports to current version. 
 
 
 
-# Construct release folder
+## Construct release folder
 
 
 In general, for a release, make simple version for public consumption
@@ -41,6 +41,8 @@ Change Ontology Version IRI to point to the release IRI (e.g.,
 Change Ontology Prefixes in tab next to Ontology Imports and change if necessary
 
 
+## Update PURLS
+See also wiki page for PURL maintenance.
 
 ### In Purl.org:
 
