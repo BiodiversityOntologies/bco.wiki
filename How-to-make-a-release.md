@@ -72,17 +72,3 @@ Example: https://raw.githubusercontent.com/tucotuco/bco/master/
 Set the Target URL to the absolute URL of the file.
 
 Example: http://bco.googlecode.com/git/releases/2014-05-27/bco.owl
-
-
-### Maintainers in PURL.org:
-log in
-
-Select GROUPs tab
-
-Choose action - Modify an existing group
-
-GroupID - 'bcomaintainers'
-
-Click on the Modify record icon
-
-Add to (or remove from) the Maintainer IDs list
