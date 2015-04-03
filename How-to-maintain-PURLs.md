@@ -8,7 +8,7 @@ The second rule of PURLs: Do not delete a PURL.
 
 Seriously. Once you delete (or "tombstone" in PURL parlance) a PURL, we cannot get it back, no matter how nicely you ask, so please do not delete them.
 
-You must be a member of the BCO PURL user group to modify the BCO PURLS. Current group members are Ramona Walls and John Wieczorek.
+You must be a member of the BCO PURL user group to modify the BCO PURLS. Current group members are R. Walls, J. Wieczorek, and R. Guralnick. In the event that all BCO maintainers are incapacitated, there should be a member of the OBO Foundry Technical working group who can edit the PURLS and give permission to a new maintainer.
 
 ### Help
 
