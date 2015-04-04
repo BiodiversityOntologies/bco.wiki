@@ -11,16 +11,9 @@ This is a placeholder for documentation on best practices for making a release o
 In the future we may want to look at Jenkins for automating the imports to current version. 
 
 ## Construct release folder
+(NOTE: This is subject to change, as OWLTools is under revision.)
 
-1. You will need to install OORT for this step. Follow the instructions on the [OWLTools] (https://github.com/owlcollab/owltools) home page. 
-
-
-In general, for a release, make simple version for public consumption
-
-
-http://purl.obolibrary.org/obo/bco/releases/2013-10-01/bco-non-classified.owl
-
-### In Github:
+1. You will need to install OORT for this step. Follow the instructions on the [OWLTools] (https://github.com/owlcollab/owltools) home page. For this you will first need to install Maven and make sure the Maven directory is in your PATH. Note that Maven only works with Java 1.7 or higher, so you may need to set JAVA_HOME using something like export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_40.jdk/Contents/Home. Do this before building OWLTools.
 
 
 Run OBO Ontology Release Tool (OORT) to create a new release folder to hold the release using the date pattern yyyy-mm-dd.
@@ -31,7 +24,9 @@ Remove unneeded files.
 
 From BCO, Refactor - Merge ontologies - select all ontologies except BCO to merge into existing ontology. Save.
 
-Merge all imports into bco.owl, pre-reasoned is in non-classified
+Merge all imports into bco.owl (pre-reasoned, pre-classified)
+
+Also release a non-classified version, which is similar to the editors' version
 
 
 
