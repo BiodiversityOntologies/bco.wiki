@@ -46,12 +46,6 @@ See also [wiki page for PURL maintenance] (https://github.com/tucotuco/bco/wiki/
 
 ### In Purl.org:
 
-1) For a partial redirect for a directory, 'Set Type of PURL' to 'Partial-redirect PURL'
-
-Set the Target URL to the base URL for the partial redirect.
-
-Example: https://raw.githubusercontent.com/tucotuco/bco/master/
-
 2) For a release file, 'Set Type of PURL' to 'Simple redirection to a target URL (302)'
 
 Set the Target URL to the absolute URL of the file.
