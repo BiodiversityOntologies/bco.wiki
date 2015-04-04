@@ -42,24 +42,9 @@ Change Ontology Prefixes in tab next to Ontology Imports and change if necessary
 
 
 ## Update PURLS
-See also wiki page for PURL maintenance.
+See also [wiki page for PURL maintenance] (https://github.com/tucotuco/bco/wiki/How-to-maintain-PURLs).
 
 ### In Purl.org:
-
-Log in
-
-Select PURLs tab
-
-Choose action - Search for a PURL
-
-Enter Maintainer IDs 'bcomaintainers'
-
-Click Search
-
-Find PURL on the results list
-
-Click on the modify record icon next to the PURL or choice
-
 
 1) For a partial redirect for a directory, 'Set Type of PURL' to 'Partial-redirect PURL'
 
