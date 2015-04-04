@@ -12,7 +12,9 @@ In the future we may want to look at Jenkins for automating the imports to curre
 
 ## Construct release folder
 
-1. You will need to install OORT for this step. Follow the instructions on the home page of [OWLTools https://github.com/owlcollab/owltools]. 
+1. You will need to install OORT for this step. Follow the instructions on the [OWLTools] (https://github.com/owlcollab/owltools) home page. 
+
+
 In general, for a release, make simple version for public consumption
 
 
