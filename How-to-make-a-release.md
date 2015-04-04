@@ -2,9 +2,11 @@ This is a placeholder for documentation on best practices for making a release o
 
 
 ## Prepare release candidate
+1. Use GitHub to make a .
 
-1.  Standard within obo foundry - and it is also a best practice for BCO - is to assure that the imports into BCO are the latest/up-to-date.  In the future we may want to look at Jenkins for automating the imports to current version. 
+2.  Standard within obo foundry - and it is also a best practice for BCO - is to assure that the imports into BCO are the latest/up-to-date. To do this, use OntoFox (http://ontofox.hegroup.org/) to rerun any import ontology scripts. Any hand edits to import files should be listed as comments in the Ontofox import script (in docs).
 
+In the future we may want to look at Jenkins for automating the imports to current version. 
 
 
 ## Construct release folder
