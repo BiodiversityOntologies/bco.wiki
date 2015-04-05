@@ -12,9 +12,24 @@ This is a placeholder for documentation on best practices for making a release o
 (NOTE: This is subject to change, as OWLTools is under revision.)
 
 1. You will need to install OORT for this step. Follow the instructions on the [OWLTools] (https://github.com/owlcollab/owltools) home page. For this you will first need to install Maven and make sure the Maven directory is in your PATH. Note that Maven only works with Java 1.7 or higher, so you may need to set JAVA_HOME using something like export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_40.jdk/Contents/Home. Do this before building OWLTools.
-(Right now, 4/2014, I am not able to install OWLTools from the latest github pull. I have submitted an issue to this effect.)
 
-Run OBO Ontology Release Tool (OORT) to create a new release folder to hold the release using the date pattern yyyy-mm-dd.
+Right now, 4/2014, I am not able to install OWLTools from the latest github pull. I have submitted an issue to this effect. Therefore, these instructions are written using and older version of OORT with a GUI.
+
+2. Open the Ontology Release Tool (OORT) GUI. Under Inputs/Outputs, select (from within the bco/src/ontology folder on your desktop):
+bco.owl
+bfo_bco_imports.owl
+dwcterms.owl
+obi_bco_imports.owl
+For Folder, select $home/OORT/bco/releases
+
+3. Under Advanced choose:
+Options: Make original, Check and Repair Annotation Cardinalities, 
+Ontology Checks: all but Cycle Checks
+Write Formats: OWL
+Reasoner: HermiT
+
+4. Click
+
 
 Save generated release folder to bco directory
 
