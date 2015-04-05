@@ -6,7 +6,7 @@ This is a placeholder for documentation on best practices for making a release o
 
 2. When you think the ontology is ready to be released, contact the BCO editors and ask them to review it. (Need to make a page for release review criteria).
 
-3. See the [internal review page (https://github.com/tucotuco/bco/wiki/Ontology-internal-review-best-practices) for review criteria.
+3. See the [internal review page] (https://github.com/tucotuco/bco/wiki/Ontology-internal-review-best-practices) for review criteria.
 
 ## Construct release folder
 (NOTE: This is subject to change, as OWLTools is under revision.)
