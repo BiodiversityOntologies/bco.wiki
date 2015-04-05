@@ -6,15 +6,13 @@ This is a placeholder for documentation on best practices for making a release o
 
 2. When you think the ontology is ready to be released, contact the BCO editors and ask them to review it. (Need to make a page for release review criteria).
 
-2.  Standard within obo foundry - and it is also a best practice for BCO - is to assure that the imports into BCO are the latest/up-to-date. To do this, use OntoFox (http://ontofox.hegroup.org/) to rerun any import ontology scripts. Any hand edits to import files should be listed as comments in the Ontofox import script (in docs).
-
-In the future we may want to look at Jenkins for automating the imports to current version. 
+3. See the [internal review page (https://github.com/tucotuco/bco/wiki/Ontology-internal-review-best-practices) for review criteria.
 
 ## Construct release folder
 (NOTE: This is subject to change, as OWLTools is under revision.)
 
 1. You will need to install OORT for this step. Follow the instructions on the [OWLTools] (https://github.com/owlcollab/owltools) home page. For this you will first need to install Maven and make sure the Maven directory is in your PATH. Note that Maven only works with Java 1.7 or higher, so you may need to set JAVA_HOME using something like export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_40.jdk/Contents/Home. Do this before building OWLTools.
-
+(Right now, 4/2014, I am not able to install OWLTools from the latest github pull. I have submitted an issue to this effect.)
 
 Run OBO Ontology Release Tool (OORT) to create a new release folder to hold the release using the date pattern yyyy-mm-dd.
 
