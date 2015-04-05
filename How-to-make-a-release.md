@@ -17,7 +17,6 @@ Right now, 4/2014, I am not able to install OWLTools from the latest github pull
 
 2. Open the Ontology Release Tool (OORT) GUI. Under Inputs/Outputs, select (from within the bco/src/ontology folder on your desktop):
 bco.owl
-bfo_bco_imports.owl
 dwcterms.owl
 obi_bco_imports.owl
 For Folder, select $home/OORT/bco/releases
