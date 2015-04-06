@@ -27,12 +27,15 @@ Ontology Checks: all but Cycle Checks
 Write Formats: OWL
 Reasoner: HermiT
 
-4. Click
+4. Click Make Release. This will lead to a series of checks, which are displayed in the Log. If the ontology fails some of the checks, go back and fix them before a release. One check it will fail is the specification of equivalent classes (e.g., dwc:MaterialSample equivalent to obi:specimen), but we want those. 
+
+5. If the equivalent classes are the only errors, you can force the release, but I cannot find a check box to do this in the GUI, or instructions on how to do it in the command line version.
 
 
-Save generated release folder to bco directory
+##Finalize release in github
+1.Copy the release folder into the bco github directory.
 
-Remove unneeded files. 
+2. Merge files:
 
 From BCO, Refactor - Merge ontologies - select all ontologies except BCO to merge into existing ontology. Save.
 
@@ -54,7 +57,7 @@ Change Ontology Prefixes in tab next to Ontology Imports and change if necessary
 
 
 ## Update PURLS
-See also [wiki page for PURL maintenance] (https://github.com/tucotuco/bco/wiki/How-to-maintain-PURLs).
+See [wiki page for PURL maintenance] (https://github.com/tucotuco/bco/wiki/How-to-maintain-PURLs).
 
 ### In Purl.org:
 
