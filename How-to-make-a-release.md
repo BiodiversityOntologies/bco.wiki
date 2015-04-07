@@ -8,14 +8,21 @@ This is a placeholder for documentation on best practices for making a release o
 
 3. See the [internal review page] (https://github.com/tucotuco/bco/wiki/Ontology-internal-review-best-practices) for review criteria.
 
-## Construct release folder
+## Construct release folder using OORT
 (NOTE: This is subject to change, as OWLTools is under revision.)
 
-1. You will need to install OORT for this step. Follow the instructions on the [OWLTools] (https://github.com/owlcollab/owltools) home page. For this you will first need to install Maven and make sure the Maven directory is in your PATH. Note that Maven only works with Java 1.7 or higher, so you may need to set JAVA_HOME using something like export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_40.jdk/Contents/Home. Do this before building OWLTools.
+1. Install OWLTools. Follow the instructions on the [OWLTools wiki] (https://github.com/owlcollab/owltools/wiki/Install-OWLTools). 
 
-Right now, 4/2014, I am not able to install OWLTools from the latest github pull. I have submitted an issue to this effect. Therefore, these instructions are written using and older version of OORT with a GUI.
+1.a. If you want to build it yourself, you will first need to install Maven and make sure the Maven directory is in your PATH. Note that Maven only works with Java 1.7 or higher, so you may need to set JAVA_HOME using something like export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_40.jdk/Contents/Home. Do this before building OWLTools. Beware that currently (4/2015) there is a maven bug so it does not build with java 1.8 (1.7 is fine), but this may be remedied in the near future.
 
-2. Open the Ontology Release Tool (OORT) GUI. Under Inputs/Outputs, select (from within the bco/src/ontology folder on your desktop):
+1.b. You can download the jars, but you will still have to move them, place them in $PATH, and possibly add execute permissions. The instructions on https://github.com/owlcollab/owltools/wiki/Install-OWLTools are not sufficient for running OORT. You will also need to download "ontology-release-runner" and "owltools-oort-all.jar" from Jenkins, and place them in /bin and (maybe) add permissions. Then you can type "ontology-release-runner -h" to get help on running OORT.
+
+2. 
+
+### Alternate instructions for using OORT as a GUI. 
+Not sure if the GUI is still available. The wiki page for instructions on Github does not exist yet (4/2015).
+ 
+1. Open the Ontology Release Tool (OORT) GUI. Under Inputs/Outputs, select (from within the bco/src/ontology folder on your desktop):
 bco.owl
 dwcterms.owl
 obi_bco_imports.owl
