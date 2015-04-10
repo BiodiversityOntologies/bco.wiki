@@ -58,6 +58,7 @@ Select bco
 Click finish.
 (This isn't really the right way, as all of the comments and creators and stuff from all of the ontologies get pushed into BCO, which is not really what we want. I'm sure there is a better way, but will have to figure that out for the next release.)
 Delete (x-out) all of the imported ontologies.
+THIS DOES SOMETHING WEIRD TO THE OBJECT PROPERTIES!
 Save as bco-merged.owl
 On the Active ontology tab, delete all the axioms from other ontologies.
 Edit the bco comment to remove the bit about being an editors version.
