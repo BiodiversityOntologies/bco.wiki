@@ -35,3 +35,7 @@ Because of the partial redirect, a URI such as http://purl.obolibrary.org/obo/bc
 5. Click on the Modify record icon
 6. Add to (or remove from) the Maintainer IDs list
 7. Click okay, and changes are saved (it is not that obvious that something has changed).
+
+
+
+
