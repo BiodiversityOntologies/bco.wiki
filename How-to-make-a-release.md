@@ -52,36 +52,25 @@ $date/
   bco-merged.owl renamed back to bco.owl
   bco-non-classified.owl
   catalog-v001.xml
-
 2. Use git add to add the dated release folder. Commit new files and push.
-
 3. make a directory in the dated folder called imports
-
 4. Edit the import files so they are based on purls. (This should be automated in the future.)
-
-* a. open bfo_bco_imports.owl (from the src/ontology directory)
-
-* b. add a version IRI of the form: http://purl.obolibrary.org/obo/bco/releases/$date/bfo_bco_imports.owl
-
-* c. save under releases/$date. Appears that it needs to be in OWL for the purl to work, although I am not sure if that is what is really the problem.
-
-* d. close the file and re-open it. This gets it into the catalog file.
-
-* e. Add the new file in git. Commit and push (should commit both new file and catalog). Make sure that is opens from the purl http://purl.obolibrary.org/obo/bco/releases/2015-04-10/bfo_bco_imports.owl. This will work in Protege 5.
-
-* f. Repeat the above steps for dwcterms.owl and obi_bco_imorts.owl
-
+  * a. open bfo_bco_imports.owl (from the src/ontology directory)
+  * b. add a version IRI of the form: http://purl.obolibrary.org/obo/bco/releases/$date/bfo_bco_imports.owl
+  * c. save under releases/$date. Appears that it needs to be in OWL for the purl to work, although I am not sure if that is what is really the problem.
+  * d. close the file and re-open it. This gets it into the catalog file.
+  * e. Add the new file in git. Commit and push (should commit both new file and catalog). Make sure that is opens from the purl http://purl.obolibrary.org/obo/bco/releases/2015-04-10/bfo_bco_imports.owl. This will work in Protege 5.
+  * f. Repeat the above steps for dwcterms.owl and obi_bco_imorts.owl
 5. Change imports in bco-non-classified.owl to point to purls.
-
-* a. open bco-non-classified.owl and delete (x out) the imports for bfo_bco_imorts.owl, dwcterms.owl, and obi_bco_imorts.owl.
-
-* b. Add a new direct import from a document on the web: http://purl.obolibrary.org/obo/bco/releases/2015-04-10/bfo_bco_imports.owl. Repeat for http://purl.obolibrary.org/obo/bco/releases/2015-04-10/dwcterms.owl and http://purl.obolibrary.org/obo/bco/releases/2015-04-10/obi_bco_imports.owl.
-
-* c. save, close, re-open, commit, push
-
+  * a. open bco-non-classified.owl and delete (x out) the imports for bfo_bco_imorts.owl, dwcterms.owl, and obi_bco_imorts.owl.
+  * b. Add a new direct import from a document on the web:
+    * http://purl.obolibrary.org/obo/bco/releases/2015-04-10/bfo_bco_imports.owl. 
+  * c. Repeat for:
+    * http://purl.obolibrary.org/obo/bco/releases/2015-04-10/dwcterms.owl and
+    * http://purl.obolibrary.org/obo/bco/releases/2015-04-10/obi_bco_imports.owl.
+  * d. save, close, re-open, commit, push
 Sometimes there are problems getting this to work because of the catalog file. These can generally be solved by closing the files and re-opening before commit, then checking to make sure that the catalog file has changed too. If all else fails, delete the catalog, reopen the ontology, and push the new catalog.
-
-* d. check imports by opening bco-non-classified from http://purl.obolibrary.org/obo/bco/2015-04-10/bco-non-classified.owl
+  * e. check imports by opening bco-non-classified from http://purl.obolibrary.org/obo/bco/2015-04-10/bco-non-classified.owl
 
 ## Update PURLS
 See [wiki page for PURL maintenance] (https://github.com/tucotuco/bco/wiki/How-to-maintain-PURLs).
