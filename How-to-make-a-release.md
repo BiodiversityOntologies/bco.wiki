@@ -90,7 +90,7 @@ b. Add a new direct import from a document on the web: http://purl.obolibrary.or
 
 c. save, close, re-open, commit, push
 
-Sometimes there are problems getting this to work because of the catalog file. These can generally be solved by closing the files and re-opening before commit, then checking to make sure that the catalog file has changed too.
+Sometimes there are problems getting this to work because of the catalog file. These can generally be solved by closing the files and re-opening before commit, then checking to make sure that the catalog file has changed too. If all else fails, delete the catalog, reopen the ontology, and push the new catalog.
 
 d. check imports by opening bco-non-classified from http://purl.obolibrary.org/obo/bco/2015-04-10/bco-non-classified.owl
 
