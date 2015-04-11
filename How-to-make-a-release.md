@@ -97,10 +97,3 @@ d. check imports by opening bco-non-classified from http://purl.obolibrary.org/o
 ## Update PURLS
 See [wiki page for PURL maintenance] (https://github.com/tucotuco/bco/wiki/How-to-maintain-PURLs).
 
-### In Purl.org:
-
-2) For a release file, 'Set Type of PURL' to 'Simple redirection to a target URL (302)'
-
-Set the Target URL to the absolute URL of the file.
-
-Example: http://bco.googlecode.com/git/releases/2014-05-27/bco.owl
