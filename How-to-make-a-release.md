@@ -33,25 +33,25 @@ Reasoner: HermiT
 6. Once the equivalent classes are the only errors, you can force the release. Quite OORT and reopen it by typing "./ontology-release-runner-gui --force". Follow the same instructions as above to make a release.
 7. Navigate to the folder where the release was saved ($home/OORT/bco/releases/$date). Open up bco.owl and bco-non-classified.owl and make sure they are okay
 8. Merge files in bco.owl:
-Open the release version of bco.owl.
-Under refractor, choose Merge ontologies...
-Select annotations.owl, bfo-classes-minimal.owl, bfo_bco_imports, dwcterms, obi_bco_imports, ontology-metadata.owl, and core.owl (everything except bco).
-Select "merge into an existing ontology"
-Select bco
-Click finish.
-Delete (x-out) all of the imported ontologies.
+  * Open the release version of bco.owl.
+  * Under refractor, choose Merge ontologies...
+  * Select annotations.owl, bfo-classes-minimal.owl, bfo_bco_imports, dwcterms, obi_bco_imports, ontology-metadata.owl, and core.owl (everything except bco).
+  * Select "merge into an existing ontology"
+  * Select bco
+  * Click finish.
+  * Delete (x-out) all of the imported ontologies.
 (This isn't really the right way, as all of the comments and creators and stuff from all of the ontologies get pushed into BCO, which is not really what we want. I'm sure there is a better way, but will have to figure that out for the next release. I think it can be done with OwlTools)
-Save as bco-merged.owl
-On the Active ontology tab, delete all the axioms from other ontologies.
-Edit the bco comment to remove the bit about being an editors version.
-Save.
+  * Save as bco-merged.owl
+  * On the Active ontology tab, delete all the axioms from other ontologies.
+  * Edit the bco comment to remove the bit about being an editors version.
+  * Save.
 
 ##Move the release into Github
 1. Move the following directory/files into the GitHub repository under releases:
-$date/
-  bco-merged.owl renamed back to bco.owl
-  bco-non-classified.owl
-  catalog-v001.xml
+  * $date/
+    * bco-merged.owl renamed back to bco.owl
+    * bco-non-classified.owl
+    * catalog-v001.xml
 2. Use git add to add the dated release folder. Commit new files and push.
 3. make a directory in the dated folder called imports
 4. Edit the import files so they are based on purls. (This should be automated in the future.)
@@ -60,9 +60,9 @@ $date/
   * c. save under releases/$date. Appears that it needs to be in OWL for the purl to work, although I am not sure if that is what is really the problem.
   * d. close the file and re-open it. This gets it into the catalog file.
   * e. Add the new file in git. Commit and push (should commit both new file and catalog). Make sure that is opens from the purl http://purl.obolibrary.org/obo/bco/releases/2015-04-10/bfo_bco_imports.owl. This will work in Protege 5.
-  * f. Repeat the above steps for dwcterms.owl and obi_bco_imorts.owl
+  * f. Repeat the above steps for dwcterms.owl and obi_bco_imports.owl
 5. Change imports in bco-non-classified.owl to point to purls.
-  * a. open bco-non-classified.owl and delete (x out) the imports for bfo_bco_imorts.owl, dwcterms.owl, and obi_bco_imorts.owl.
+  * a. open bco-non-classified.owl and delete (x out) the imports for bfo_bco_imports.owl, dwcterms.owl, and obi_bco_imports.owl.
   * b. Add a new direct import from a document on the web:
     * http://purl.obolibrary.org/obo/bco/releases/2015-04-10/bfo_bco_imports.owl. 
   * c. Repeat for:
