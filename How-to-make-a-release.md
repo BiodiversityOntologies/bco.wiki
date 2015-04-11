@@ -57,21 +57,25 @@ On the Active ontology tab, delete all the axioms from other ontologies.
 Edit the bco comment to remove the bit about being an editors version.
 Save.
 
-##Finalize release in github
-1.Copy the release folder into the bco github directory. 
+##Move the release into github
+1. Move the following directory/files into the github repository under releases:
+$date/
+  bco-merged.owl renamed back to bco.owl
+  bco-non-classified.owl
+  catalog-v001.xml
 
+2. Use git add to add the dated release folder. Commit new files and push.
 
-From BCO, Refactor - Merge ontologies - select all ontologies except BCO to merge into existing ontology. Save.
+3. make a directory in the dated folder called imports
 
-Merge all imports into bco.owl (pre-reasoned, pre-classified)
+4. Edit bco-non-classified.owl so the import files are based on purls. Below is the example for bfo_bco_imports.owl. Do the same thing for obi_bco_imports.owl and dwtwerms.owl. (This should be automated in the future.)
+UNDER CONSTRUCTION - DO NOT USE!
+a. open bfo_bco_imports.owl (from the src/ontology directory)
+b. add a version IRI of the form: http://purl.obolibrary.org/obo/bco/releases/$date/imports/bfo_bco_imports.owl
+c. Under Active Ontologies, in the Ontology Prefixes window, change the ontology prefix to http://purl.obolibrary.org/obo/bfo_bco_imports.owl#
+d. save under releases/imports/$date
+e. commit and push
 
-Also release a non-classified version, which is similar to the editors' version
-
-
-
-### In ontology files:
-
-Make sure all of the paths are consistent for a persistent immutable release.
 
 Change Ontology IRI to point to the non-release IRI (e.g., 
 
