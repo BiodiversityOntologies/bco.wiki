@@ -20,7 +20,7 @@ You must be a member of the BCO PURL user group to modify the BCO PURLS. Current
 
 | *PURL* | *Redirects to* | 
 | ------ | -------------- |
-| http://purl.obolibrary.org/obo/bco.owl | most current release: http://bco.googlecode.com/git/releases/[current_date]/bco.owl |
+| http://purl.obolibrary.org/obo/bco.owl | most current release: https://raw.githubusercontent.com/tucotuco/bco/master/releases/[current_release_date as yyyy-mm-dd]/bco.owl |
 | http://purl.obolibrary.org/obo/bco/bco-non-classified.owl | most current release of non-reasoned, non-merged ontology: http://purl.obolibrary.org/obo/bco/releases/[current_date]/bco-non-classified.owl |
 | http://purl.obolibrary.org/obo/bco_0000036 (for any non-deprecated term) | http://www.ontobee.org/browser/rdf.php?o=BCO&iri=http://purl.obolibrary.org/obo/bco_0000036 |
 | http://purl.obolibrary.org/obo/bco/ | https://github.com/tucotuco/bco (partial redirect to the BCO Github repository) |
