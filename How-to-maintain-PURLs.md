@@ -11,10 +11,9 @@ Seriously. Once you delete (or "tombstone" in PURL parlance) a PURL, we cannot g
 You must be a member of the BCO PURL user group to modify the BCO PURLS. Current group members are R. Walls, J. Wieczorek, and R. Guralnick. In the event that all BCO maintainers are incapacitated, there should be a member of the OBO Foundry Technical working group who can edit the PURLS and give permission to a new maintainer.
 
 ### Help
+[OBO Foundry PURL Guide](http://code.google.com/p/obo-foundry-operations-committee/wiki/PURLGuide?ts=1381185021&updated=PURLGuide )
 
-[http://code.google.com/p/obo-foundry-operations-committee/wiki/PURLGuide?ts=1381185021&updated=PURLGuide OBO Foundry PURL Guide]
-
-[http://purl.org/docs/help.html PURL.org Help]
+[PURL.org Help](http://purl.org/docs/help.html)
 
 ### BCO PURLS
 
