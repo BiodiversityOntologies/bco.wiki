@@ -26,7 +26,7 @@ Place them in /bin or similar and add execute permission.
 
 2. Go to /bin and type './ontology-release-runner-gui' to open the GUI and force a release (you should be able to do this from wherever, but I haven't gotten it working yet).
 
-3. Under Inputs/Outputs, select (from within the bco/src/ontology folder on your github repository):
+3. Under Inputs/Outputs, select (from within the bco/src/ontology folder on your GitHub repository):
 bco.owl
 
 For Folder, select $home/OORT/bco
@@ -57,8 +57,8 @@ On the Active ontology tab, delete all the axioms from other ontologies.
 Edit the bco comment to remove the bit about being an editors version.
 Save.
 
-##Move the release into github
-1. Move the following directory/files into the github repository under releases:
+##Move the release into Github
+1. Move the following directory/files into the GitHub repository under releases:
 $date/
   bco-merged.owl renamed back to bco.owl
   bco-non-classified.owl
@@ -78,7 +78,7 @@ c. save under releases/$date. Appears that it needs to be in OWL for the purl to
 
 d. close the file and re-open it. This gets it into the catalog file.
 
-e. Add the new file in git. Commit and push (should commit both new file and catalog). Make sure that is opens from the purl http://purl.obolibrary.org/obo/bco/releases/2015-04-10/bfo_bco_imports.owl. This will may work in Protege 5.
+e. Add the new file in git. Commit and push (should commit both new file and catalog). Make sure that is opens from the purl http://purl.obolibrary.org/obo/bco/releases/2015-04-10/bfo_bco_imports.owl. This will work in Protege 5.
 
 d. Repeat the above steps for dwcterms.owl and obi_bco_imorts.owl
 
