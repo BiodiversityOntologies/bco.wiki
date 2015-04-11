@@ -113,7 +113,8 @@ to
 and from 
 
 ```bash
-https://raw.githubusercontent.com/tucotuco/bco/feature/location/src/ontology/dwctype.owl rdf:type owl:Ontology ```
+https://raw.githubusercontent.com/tucotuco/bco/feature/location/src/ontology/dwctype.owl rdf:type owl:Ontology
+```
 
 to
 
