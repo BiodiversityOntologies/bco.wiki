@@ -28,11 +28,6 @@ Place them in /bin or similar and add execute permission.
 
 3. Under Inputs/Outputs, select (from within the bco/src/ontology folder on your github repository):
 bco.owl
-bfo_bco_imports.owl
-dwcterms.owl
-obi_bco_imports.owl
-
-Be sure bco.owl is first. Order of the others doesn't matter.
 
 For Folder, select $home/OORT/bco
 
@@ -49,21 +44,18 @@ Reasoner: HermiT
 6. Navigate to the folder where the release was saved ($home/OORT/bco/releases/$date). Open up bco.owl and bco-non-classified.owl and make sure they are okay
 
 7. Merge files in bco.owl:
-(SECTION UNDER CONSTRUCTION. DON'T FOLLOW THIS!)
 Open the release version of bco.owl.
 Under refractor, choose Merge ontologies...
-Select everything except bfo_bco_imports, dwcterms, and obi_bco_imports
+Select annotations.owl, bfo-classes-minimal.owl, bfo_bco_imports, dwcterms, obi_bco_imports, ontology-metadata.owl, and core.owl (everything except bco).
 Select "merge into an existing ontology"
 Select bco
 Click finish.
-(This isn't really the right way, as all of the comments and creators and stuff from all of the ontologies get pushed into BCO, which is not really what we want. I'm sure there is a better way, but will have to figure that out for the next release.)
 Delete (x-out) all of the imported ontologies.
-THIS DOES SOMETHING WEIRD TO THE OBJECT PROPERTIES!
+(This isn't really the right way, as all of the comments and creators and stuff from all of the ontologies get pushed into BCO, which is not really what we want. I'm sure there is a better way, but will have to figure that out for the next release. I think it can be done with OwlTools)
 Save as bco-merged.owl
 On the Active ontology tab, delete all the axioms from other ontologies.
 Edit the bco comment to remove the bit about being an editors version.
 Save.
-
 
 ##Finalize release in github
 1.Copy the release folder into the bco github directory. 
