@@ -1,7 +1,7 @@
 ## Prepare release candidate
 1. Use GitHub to make a milestone for the release. Add the milestone to any issues that must be finished before the release.
 
-2. When you think the ontology is ready to be released, contact the BCO editors and ask them to review it. (Need to make a page for release review criteria).
+2. When you think the ontology is ready to be released, contact the BCO editors and ask them to review it.
 
 3. See the [internal review page] (https://github.com/tucotuco/bco/wiki/Ontology-internal-review-best-practices) for review criteria.
 
