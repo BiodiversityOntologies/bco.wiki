@@ -24,7 +24,9 @@ For term IRIs, we have a partial redirect set up:
 
 
 # Old instructions
-PURLS are now handled directly by OBO Foundry instead of purl.org. See instructions [here] (https://github.com/OBOFoundry/purl.obolibrary.org)
+PURLS are now handled directly by OBO Foundry instead of purl.org. See instructions [here] (https://github.com/OBOFoundry/purl.obolibrary.org). 
+
+The text below is maintained in case we need to do any work in purl.org again.
 
 ## Change Maintainers in PURL.org:
 1. log in
