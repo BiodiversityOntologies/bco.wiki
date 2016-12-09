@@ -1,4 +1,4 @@
-Replaces old methods, available at 
+Replaces old methods, available at https://github.com/BiodiversityOntologies/bco/wiki/Former-release-process
 
 ## Prepare release candidate
 1. Use GitHub to make a milestone for the release. Add the milestone to any issues that must be finished before the release.
@@ -75,4 +75,4 @@ Sometimes there are problems getting this to work because of the catalog file. T
   * e. check imports by opening bco-non-classified from http://purl.obolibrary.org/obo/bco/2015-04-10/bco-non-classified.owl
 
 ## Update PURLS
-See [wiki page for PURL maintenance] (https://github.com/tucotuco/bco/wiki/How-to-maintain-PURLs).
+See [wiki page for PURL maintenance] (https://github.com/BiodiversityOntologies/bco/wiki/How-to-maintain-PURLs).
