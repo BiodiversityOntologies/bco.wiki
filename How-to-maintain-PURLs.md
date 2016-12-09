@@ -13,6 +13,8 @@ Seriously. Once you delete (or "tombstone" in PURL parlance) a PURL, we cannot g
 
 BCO PURLs are specified in a [YAML file] (https://github.com/OBOFoundry/purl.obolibrary.org/blob/master/config/bco.yml) on the [OBO Library Purl Repository] (https://github.com/OBOFoundry/purl.obolibrary.org).
 
+#### Need to update the material below.
+
 Because of the partial redirect, a URI such as http://purl.obolibrary.org/obo/bco/releases/2013-10-01/bco.owl will automatically redirect to http://bco.googlecode.com/git/releases/2013-10-01/bco.owl, so we don't need to create new PURLS for each file at each release. *However*, the simple PURLs (http://purl.obolibrary.org/obo/bco.owl, http://purl.obolibrary.org/obo/bco/bco-non-classified.owl, and any others we might create in the future) do need to be updated with each release.
 
 For term IRIs, we have a partial redirect set up:
