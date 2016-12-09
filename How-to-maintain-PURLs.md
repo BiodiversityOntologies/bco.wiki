@@ -30,6 +30,11 @@ For term IRIs, we have a partial redirect set up:
 
 /obo/bco/about/ redirects to http://www.ontobee.org/browser/rdf.php?o=BCO&iri=http://purl.obolibrary.org/obo/
 
+
+
+# Old instructions
+PURLS are now handled directly by OBO Foundry instead of purl.org. See instructions [here] (https://github.com/OBOFoundry/purl.obolibrary.org)
+
 ## Change Maintainers in PURL.org:
 1. log in
 2. Select GROUPs tab
