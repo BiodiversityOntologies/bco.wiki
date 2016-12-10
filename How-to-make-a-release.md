@@ -1,21 +1,28 @@
-Replaces old methods, available at https://github.com/BiodiversityOntologies/bco/wiki/Former-release-process
+Replaces old methods, available at https://github.com/BiodiversityOntologies/bco/wiki/Former-release-process.
+
+Active changes to BCO are now made at in an editor's version available at src/ontology/bco-edit.owl. 
 
 ## Prepare release candidate
 1. Use GitHub to make a milestone for the release. Add the milestone to any issues that must be finished before the release.
 
-2. When you think the ontology is ready to be released, contact the BCO editors and ask them to review it.
+2. When you think the ontology is ready to be released, make a release candidate by saving a copy of bco-edit.owl as bco.owl in the src/ontology folder.
 
-3. See the [internal review page] (https://github.com/tucotuco/bco/wiki/Ontology-internal-review-best-practices) for review criteria.
+
+3. contact the BCO editors and ask them to review it.
+
+4. See the [internal review page] (https://github.com/tucotuco/bco/wiki/Ontology-internal-review-best-practices) for review criteria.
 
 ## Construct release folder using OORT
 (NOTE: This is subject to change, as OWLTools is under revision. Also, much of this can and should be automated.)
 
-1. Install OWLTools. Follow the instructions on the [OWLTools wiki] (https://github.com/owlcollab/owltools/wiki/Install-OWLTools). 
+### Install OWLTools. 
+
+Follow the instructions on the [OWLTools wiki] (https://github.com/owlcollab/owltools/wiki/Install-OWLTools). 
   * 1.a. If you want to build it yourself, you will first need to install Maven and make sure the Maven directory is in your PATH. Note that Maven only works with Java 1.7 or higher, so you may need to set JAVA_HOME using something like export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_40.jdk/Contents/Home. Do this before building OWLTools. Beware that currently (4/2015) there is a maven bug so it does not build with java 1.8 (1.7 is fine), but this may be remedied in the near future.
   * 1.b. You can download the jars, but you will still have to move them, place them in $PATH, and possibly add execute permissions. The instructions on https://github.com/owlcollab/owltools/wiki/Install-OWLTools are not sufficient for running OORT. You will also need to download "ontology-release-runner" and "owltools-oort-all.jar" from Jenkins, and place them in /bin and (maybe) add permissions. Then you can type "ontology-release-runner -h" to get help on running OORT.
 2. TBD
 
-### Using OORT as a GUI. 
+### Install OORT as a GUI. 
 1. Go to http://build.berkeleybop.org/userContent/owltools/ and download:
   owltools (wrapper shell script)
   owltools-runner-all.jar (jar)
@@ -23,8 +30,11 @@ Replaces old methods, available at https://github.com/BiodiversityOntologies/bco
   owltools-oort-all.jar
 Place them in /bin or similar and add execute permission.
 2. Go to /bin and type './ontology-release-runner-gui' to open the GUI and force a release (you should be able to do this from wherever, but I haven't gotten it working yet).
-3. Under Inputs/Outputs, select (from within the bco/src/ontology folder on your GitHub repository):
-bco.owl
+
+### Build the release
+
+3. Under Inputs/Outputs, select (from within the bco/src/ontology folder on your local copy of the GitHub repository): bco.owl
+
 For Folder, select $home/OORT/bco
 4. Under Advanced choose:
 Options: Make original, Check and Repair Annotation Cardinalities, 
@@ -32,7 +42,7 @@ Ontology Checks: all but Cycle Checks and alternate identify signature check
 Write Formats: OWL
 Reasoner: HermiT
 5. Click Make Release. This will lead to a series of checks, which are displayed in the Log. If the ontology fails some of the checks, go back and fix them before a release. One check it will fail is the specification of equivalent classes (e.g., dwc:MaterialSample equivalent to obi:specimen), but we want those.
-6. Once the equivalent classes are the only errors, you can force the release. Quite OORT and reopen it by typing "./ontology-release-runner-gui --force". Follow the same instructions as above to make a release.
+6. Once the equivalent classes are the only errors, you can force the release. Quit OORT and reopen it by typing "./ontology-release-runner-gui --force". Follow the same instructions as above to make a release.
 7. Navigate to the folder where the release was saved ($home/OORT/bco/releases/$date). Open up bco.owl and bco-non-classified.owl and make sure they are okay
 8. Merge files in bco.owl:
   * Open the release version of bco.owl.
@@ -49,17 +59,13 @@ Reasoner: HermiT
   * Save.
 
 ##Move the release into Github
-1. Move the following directory/files into the GitHub repository under releases:
-  * $date/
-    * bco-merged.owl renamed back to bco.owl
-    * bco-non-classified.owl
-    * catalog-v001.xml
-2. Use git add to add the dated release folder. Commit new files and push.
-3. make a directory in the dated folder called imports
-4. Edit the import files so they are based on purls. (This should be automated in the future.)
+1. Move the following directory/files into the GitHub repository under the root directory:
+   * bco-merged.owl renamed back to bco.owl
+   * bco-non-classified.owl
+2. Commit new files and push.
+4. Edit the import files IRIs so they are based on purls. (This should be automated in the future.)
   * a. open bfo_bco_imports.owl (from the src/ontology directory)
-  * b. add a version IRI of the form: http://purl.obolibrary.org/obo/bco/releases/$date/bfo_bco_imports.owl
-  * c. save under releases/$date. Appears that it needs to be in OWL for the purl to work, although I am not sure if that is what is really the problem.
+  * b. add a version IRI of the form: http://purl.obolibrary.org/obo/bco/
   * d. close the file and re-open it. This gets it into the catalog file.
   * e. Add the new file in git. Commit and push (should commit both new file and catalog). Make sure that is opens from the purl http://purl.obolibrary.org/obo/bco/releases/2015-04-10/bfo_bco_imports.owl. This will work in Protege 5.
   * f. Repeat the above steps for dwcterms.owl and obi_bco_imports.owl
