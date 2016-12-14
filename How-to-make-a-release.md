@@ -51,10 +51,14 @@ Reasoner: HermiT
 
 * Once the equivalent classes are the only errors, you can force the release. Quit OORT and reopen it by typing "./ontology-release-runner-gui --force". Follow the same instructions as above to make a release.
 
-* Navigate to the folder where the release was saved ($home/OORT/bco/releases/$date). Open up bco.owl and bco-non-classified.owl and make sure they are okay
+* Navigate to the folder where the release was saved ($home/OORT/bco/. Open up bco.owl and bco-non-classified.owl and make sure they are okay
+
+* Save bco.owl in the main repo src/ontology/bco.owl, replacing what is there. This is the inferred version of bco without any merges.
+
+* Save bco-non-classified.owl in the main repo home folder, replacing what is there. This is the non-classified version of bco without any merges that is saved as part of the release tag.
 
 * Merge files in bco.owl:
-  * Open the release version of bco.owl.
+  * Open the src/ontology/bco.owl.
   * Under refractor, choose Merge ontologies...
   * Select annotations.owl, bfo-classes-minimal.owl, bfo_bco_imports, dwcterms, obi_bco_imports, ontology-metadata.owl, pco_bco_imports.owl and core.owl (everything except bco).
   * Select "merge into an existing ontology"
@@ -62,16 +66,15 @@ Reasoner: HermiT
   * Click finish.
   * Delete (x-out) all of the imported ontologies.
 (This isn't really the right way, as all of the comments and creators and stuff from all of the ontologies get pushed into BCO, which is not really what we want. I'm sure there is a better way, but will have to figure that out for the next release. I think it can be done with OwlTools)
-  * Save as bco-merged.owl
   * On the Active ontology tab, delete the axioms from other ontologies.
+  * Save in home folder of repo as bco.owl. This will be the main ontology file for the release.
   * Edit the bco comment to remove the bit about being an editors version.
   * Save.
 
 ##Move the release into Github
-1. Move the following directory/files into the GitHub repository under the root directory:
-   * bco-merged.owl renamed back to bco.owl
-   * bco-non-classified.owl
-2. Commit new files and push.
+* Commit new files and push.
+
+
 4. Edit the import files IRIs so they are based on purls. (This should be automated in the future.)
   * a. open bfo_bco_imports.owl (from the src/ontology directory)
   * b. add a version IRI of the form: http://purl.obolibrary.org/obo/bco/
