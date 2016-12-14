@@ -70,27 +70,32 @@ Reasoner: HermiT
   * Save in home folder of repo as bco.owl. This will be the main ontology file for the release.
   * Edit the bco comment to remove the bit about being an editors version.
   * Save.
+  * Commit new files and push.
 
-##Move the release into Github
-* Commit new files and push.
+##Update IRIs of import files
+* Edit the import files IRIs in the release version of bco-non-classified so they are based on purls. (This should be automated in the future.) The IRIs will need to be changed back to the raw form after the release tag is made, for editing to work properly, if there are any changes to the import file. 
+* Need to update the following files, but only if the import file has changed since the last release:
+    * bfo_bco_imports.owl
+    * dwcterms.owl
+    * obi_bco_imports.owl
+    * pco_bco_imports.owl
+(ro import file is no longer used)
+* For each ontology above, follow these steps:
+    * open pco_bco_imports.owl (from the src/ontology directory)
+    * add and IRI of the form: http://purl.obolibrary.org/obo/bco/imports/pco_bco_import.owl
+    * and a version IRI of the form: http://purl.obolibrary.org/obo/bco/2016-12-14/imports/pco_bco_import.owl
+    * save file in bco/imports/.
+    * close file and reopen.
+* Commit and push (should commit both files and catalog in the import directory). 
 
+* Change imports in bco-non-classified.owl to point to purls.
+  * Open bco/bco-non-classified.owl and delete (x out) the imports for any import files that are not already pointing to a purl (for now, obi and pco imports - won't need to do these next time)
+  * Add a new direct import from a document on the web of the form: http://purl.obolibrary.org/obo/bco/imports/pco_bco_imports.owl. 
+ 
+  * save, close, re-open, commit, push. Sometimes there are problems getting this to work because of the catalog file. These can generally be solved by closing the files and re-opening before commit, then checking to make sure that the catalog file has changed too. If all else fails, delete the catalog, reopen the ontology, and push the new catalog.
 
-4. Edit the import files IRIs so they are based on purls. (This should be automated in the future.)
-  * a. open bfo_bco_imports.owl (from the src/ontology directory)
-  * b. add a version IRI of the form: http://purl.obolibrary.org/obo/bco/
-  * d. close the file and re-open it. This gets it into the catalog file.
-  * e. Add the new file in git. Commit and push (should commit both new file and catalog). Make sure that is opens from the purl http://purl.obolibrary.org/obo/bco/releases/2015-04-10/bfo_bco_imports.owl. This will work in Protege 5.
-  * f. Repeat the above steps for dwcterms.owl and obi_bco_imports.owl
-5. Change imports in bco-non-classified.owl to point to purls.
-  * a. open bco-non-classified.owl and delete (x out) the imports for bfo_bco_imports.owl, dwcterms.owl, and obi_bco_imports.owl.
-  * b. Add a new direct import from a document on the web:
-    * http://purl.obolibrary.org/obo/bco/releases/2015-04-10/bfo_bco_imports.owl. 
-  * c. Repeat for:
-    * http://purl.obolibrary.org/obo/bco/releases/2015-04-10/dwcterms.owl and
-    * http://purl.obolibrary.org/obo/bco/releases/2015-04-10/obi_bco_imports.owl.
-  * d. save, close, re-open, commit, push
-Sometimes there are problems getting this to work because of the catalog file. These can generally be solved by closing the files and re-opening before commit, then checking to make sure that the catalog file has changed too. If all else fails, delete the catalog, reopen the ontology, and push the new catalog.
-  * e. check imports by opening bco-non-classified from http://purl.obolibrary.org/obo/bco/2015-04-10/bco-non-classified.owl
+* the import files in bco-non-classified may not work properly until after the PURLs are updated.
 
 ## Update PURLS
 See [wiki page for PURL maintenance] (https://github.com/BiodiversityOntologies/bco/wiki/How-to-maintain-PURLs).
+
