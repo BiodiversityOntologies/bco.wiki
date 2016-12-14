@@ -15,21 +15,21 @@ Active changes to BCO are now made at in an editor's version available at src/on
 ## Construct release folder using OORT
 (NOTE: This is subject to change, as OWLTools is under revision. Also, much of this can and should be automated.)
 
-### Install OWLTools. 
+### Install OWLTools and OORT. 
 
-Follow the instructions on the [OWLTools wiki] (https://github.com/owlcollab/owltools/wiki/Install-OWLTools). 
-  * 1.a. If you want to build it yourself, you will first need to install Maven and make sure the Maven directory is in your PATH. Note that Maven only works with Java 1.7 or higher, so you may need to set JAVA_HOME using something like export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_40.jdk/Contents/Home. Do this before building OWLTools. Beware that currently (4/2015) there is a maven bug so it does not build with java 1.8 (1.7 is fine), but this may be remedied in the near future.
-  * 1.b. You can download the jars, but you will still have to move them, place them in $PATH, and possibly add execute permissions. The instructions on https://github.com/owlcollab/owltools/wiki/Install-OWLTools are not sufficient for running OORT. You will also need to download "ontology-release-runner" and "owltools-oort-all.jar" from Jenkins, and place them in /bin and (maybe) add permissions. Then you can type "ontology-release-runner -h" to get help on running OORT.
-2. TBD
-
-### Install OORT as a GUI. 
-1. Go to http://build.berkeleybop.org/userContent/owltools/ and download:
+* Go to http://build.berkeleybop.org/userContent/owltools/ and download:
   owltools (wrapper shell script)
   owltools-runner-all.jar (jar)
-  ontology-release-runner
   owltools-oort-all.jar
-Place them in /bin or similar and add execute permission.
-2. Go to /bin and type './ontology-release-runner-gui' to open the GUI and force a release (you should be able to do this from wherever, but I haven't gotten it working yet).
+  ontology-release-runner
+  ontology-release-runner-gui
+** If you want to build it yourself, you will first need to install Maven and make sure the Maven directory is in your PATH. Note that Maven only works with Java 1.7 or higher, so you may need to set JAVA_HOME using something like export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_40.jdk/Contents/Home. Do this before building OWLTools. Beware that currently (4/2015) there is a maven bug so it does not build with java 1.8 (1.7 is fine), but this may be remedied in the near future.
+* Move the downloaded items to /usr/local/bin or some place of your choice that is in your PATH.  
+* Add execute permissions to all by typing something like:
+  chmod +rwx ontology-release-runner*
+  chmod +rwx owltools* 
+
+* Go to /bin and type './ontology-release-runner-gui' to open the GUI and force a release (you should be able to do this from wherever, but I haven't gotten it working yet).
 
 ### Build the release
 
