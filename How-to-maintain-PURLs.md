@@ -17,7 +17,7 @@ BCO PURLs are specified in a [YAML file] (https://github.com/OBOFoundry/purl.obo
 At each release, edit https://github.com/OBOFoundry/purl.obolibrary.org/blob/master/config/bco.yml:
 1. Update the owl product to new URL
 2. Update the exact entry for bco-non-classified
-2. Add a new prefix for new release 
+3. Add a new prefix for new release 
 
 # Old instructions
 PURLS are now handled directly by OBO Foundry instead of purl.org. See instructions [here] (https://github.com/OBOFoundry/purl.obolibrary.org). 
