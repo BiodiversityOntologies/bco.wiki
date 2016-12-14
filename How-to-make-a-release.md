@@ -29,32 +29,41 @@ Active changes to BCO are now made at in an editor's version available at src/on
     chmod +rwx ontology-release-runner*
     chmod +rwx owltools* 
 
-* Go to /bin and type './ontology-release-runner-gui' to open the GUI and force a release (you should be able to do this from wherever, but I haven't gotten it working yet).
+* Go to /bin and type './ontology-release-runner-gui' to open the GUI and make a release (you should be able to do this from wherever, but I haven't gotten it working yet).
 
 ### Build the release
 
-3. Under Inputs/Outputs, select (from within the bco/src/ontology folder on your local copy of the GitHub repository): bco.owl
+* Under Inputs/Outputs, select (from within the bco/src/ontology folder on your local copy of the GitHub repository): bco-edit.owl
 
 For Folder, select $home/OORT/bco
-4. Under Advanced choose:
+
+* Under Advanced choose:
+
 Options: Make original, Check and Repair Annotation Cardinalities, 
+
 Ontology Checks: all but Cycle Checks and alternate identify signature check
+
 Write Formats: OWL
+
 Reasoner: HermiT
-5. Click Make Release. This will lead to a series of checks, which are displayed in the Log. If the ontology fails some of the checks, go back and fix them before a release. One check it will fail is the specification of equivalent classes (e.g., dwc:MaterialSample equivalent to obi:specimen), but we want those.
-6. Once the equivalent classes are the only errors, you can force the release. Quit OORT and reopen it by typing "./ontology-release-runner-gui --force". Follow the same instructions as above to make a release.
-7. Navigate to the folder where the release was saved ($home/OORT/bco/releases/$date). Open up bco.owl and bco-non-classified.owl and make sure they are okay
-8. Merge files in bco.owl:
+
+* Click Make Release. This will lead to a series of checks, which are displayed in the Log. If the ontology fails some of the checks, go back and fix them before a release. One check it will fail is the specification of equivalent classes (e.g., dwc:MaterialSample equivalent to obi:specimen), but we want those.
+
+* Once the equivalent classes are the only errors, you can force the release. Quit OORT and reopen it by typing "./ontology-release-runner-gui --force". Follow the same instructions as above to make a release.
+
+* Navigate to the folder where the release was saved ($home/OORT/bco/releases/$date). Open up bco.owl and bco-non-classified.owl and make sure they are okay
+
+* Merge files in bco.owl:
   * Open the release version of bco.owl.
   * Under refractor, choose Merge ontologies...
-  * Select annotations.owl, bfo-classes-minimal.owl, bfo_bco_imports, dwcterms, obi_bco_imports, ontology-metadata.owl, and core.owl (everything except bco).
+  * Select annotations.owl, bfo-classes-minimal.owl, bfo_bco_imports, dwcterms, obi_bco_imports, ontology-metadata.owl, pco_bco_imports.owl and core.owl (everything except bco).
   * Select "merge into an existing ontology"
   * Select bco
   * Click finish.
   * Delete (x-out) all of the imported ontologies.
 (This isn't really the right way, as all of the comments and creators and stuff from all of the ontologies get pushed into BCO, which is not really what we want. I'm sure there is a better way, but will have to figure that out for the next release. I think it can be done with OwlTools)
   * Save as bco-merged.owl
-  * On the Active ontology tab, delete all the axioms from other ontologies.
+  * On the Active ontology tab, delete the axioms from other ontologies.
   * Edit the bco comment to remove the bit about being an editors version.
   * Save.
 
