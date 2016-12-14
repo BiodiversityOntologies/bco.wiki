@@ -99,3 +99,7 @@ Reasoner: HermiT
 ## Update PURLS
 See [wiki page for PURL maintenance] (https://github.com/BiodiversityOntologies/bco/wiki/How-to-maintain-PURLs).
 
+- prefix: /imports/
+  replacement: https://raw.githubusercontent.com/BiodiversityOntologies/bco/2016-12-14/imports/
+
+
