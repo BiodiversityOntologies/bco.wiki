@@ -18,16 +18,16 @@ Active changes to BCO are now made at in an editor's version available at src/on
 ### Install OWLTools and OORT. 
 
 * Go to http://build.berkeleybop.org/userContent/owltools/ and download:
-  owltools (wrapper shell script)
-  owltools-runner-all.jar (jar)
-  owltools-oort-all.jar
-  ontology-release-runner
-  ontology-release-runner-gui
-* * If you want to build it yourself, you will first need to install Maven and make sure the Maven directory is in your PATH. Note that Maven only works with Java 1.7 or higher, so you may need to set JAVA_HOME using something like export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_40.jdk/Contents/Home. Do this before building OWLTools. Beware that currently (4/2015) there is a maven bug so it does not build with java 1.8 (1.7 is fine), but this may be remedied in the near future.
+    owltools (wrapper shell script)
+    owltools-runner-all.jar (jar)
+    owltools-oort-all.jar
+    ontology-release-runner
+    ontology-release-runner-gui
+    * If you want to build it yourself, you will first need to install Maven and make sure the Maven directory is in your PATH. Note that Maven only works with Java 1.7 or higher, so you may need to set JAVA_HOME using something like export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_40.jdk/Contents/Home. Do this before building OWLTools. Beware that currently (4/2015) there is a maven bug so it does not build with java 1.8 (1.7 is fine), but this may be remedied in the near future.
 * Move the downloaded items to /usr/local/bin or some place of your choice that is in your PATH.  
 * Add execute permissions to all by typing something like:
-  chmod +rwx ontology-release-runner*
-  chmod +rwx owltools* 
+    chmod +rwx ontology-release-runner*
+    chmod +rwx owltools* 
 
 * Go to /bin and type './ontology-release-runner-gui' to open the GUI and force a release (you should be able to do this from wherever, but I haven't gotten it working yet).
 
