@@ -11,3 +11,5 @@
 5) If the Entity is a SubClass Of anything, remove the subclass(es).
 
 6) Add SubClass Of "Obsolete Class". This will move the Entity to the list under the Entity "Obsolete Class".
+
+7) Change the primary label from `$classname` to `obsolete $classname`.
