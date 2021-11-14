@@ -7,7 +7,15 @@ Active changes to BCO are now made in an editor's version available at src/ontol
 
 2. When you think the ontology is ready to be released, contact the BCO editors and ask them to review it.
 
-4. See the [internal review page] (https://github.com/tucotuco/bco/wiki/Ontology-internal-review-best-practices) for review criteria.
+3. See the [internal review page](https://github.com/tucotuco/bco/wiki/Ontology-internal-review-best-practices) for review criteria.
+
+## Update PURLS
+See [wiki page for PURL maintenance] (https://github.com/BiodiversityOntologies/bco/wiki/How-to-maintain-PURLs).
+
+
+
+------------------
+# Outdated release notes
 
 ## Construct release folder using OORT
 (NOTE: This is subject to change, as OWLTools is under revision. Also, much of this can and should be automated.)
@@ -94,7 +102,4 @@ Reasoner: HermiT
   * Add a new direct import from a document on the web of the form: http://purl.obolibrary.org/obo/bco/imports/pco_bco_imports.owl. 
 * Note: These may not work until the release tag is made. You can make a release, test the PURLs and imports, and if there is a problem, delete the release.
  
-## Update PURLS
-See [wiki page for PURL maintenance] (https://github.com/BiodiversityOntologies/bco/wiki/How-to-maintain-PURLs).
-
 
